@@ -120,7 +120,7 @@ export default function Page() {
             <h2>O que você encontra aqui</h2>
             <div className="grid3 services3">
               {services.map((s) => (
-                <a href={whatsapp} key={s.id}>
+                <a href={s.whatsapp ?? whatsapp} key={s.id}>
                   <img loading="lazy" src={'/img/' + s.id + '.webp'} alt="" />
                   <h3>{s.title}</h3>
                   <p>{s.copy}</p>

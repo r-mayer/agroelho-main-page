@@ -21,6 +21,7 @@ export const services = [
   },
   {
     id: 'vet',
+    whatsapp: 'https://wa.me/5527993169904',
     title: 'Consultório veterinário',
     copy: 'Atendimento veterinário em anexo à loja. Fale com a equipe para saber os horários.',
     action: 'Consultar horários',

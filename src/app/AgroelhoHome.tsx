@@ -116,7 +116,7 @@ export default function AgroelhoHome() {
                 <div>
                   <h3>{s.title}</h3>
                   <p>{s.copy}</p>
-                  <a href={whatsapp} target="_blank" rel="noreferrer">
+                  <a href={s.whatsapp ?? whatsapp} target="_blank" rel="noreferrer">
                     <Icon name="wa" size={16} />
                     {s.action}
                   </a>
