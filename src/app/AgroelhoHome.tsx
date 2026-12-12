@@ -1,3 +1,4 @@
+import { Brand } from './Brand'
 import { ProductGallery } from './ProductGallery'
 import { Garden, Brands } from './StoreExtras'
 import { Campaign, Sectors } from './Showcase'
@@ -11,18 +12,6 @@ function Contact({ children }: { children: React.ReactNode }) {
       <Icon name="wa" size={19} />
       {children}
     </a>
-  )
-}
-function Brand() {
-  return (
-    <span className="brand" aria-label="Agroelho Pet Center">
-      <b>
-        AGR
-        <Icon name="paw" />
-        ELHO
-      </b>
-      <small>PET CENTER</small>
-    </span>
   )
 }
 export default function AgroelhoHome() {

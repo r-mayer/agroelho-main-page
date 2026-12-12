@@ -1,20 +1,8 @@
+import { Brand } from './Brand'
 import { brands, campaigns, gardenFeatures, instagram, sectors, services, whatsapp } from './content'
 import { Icon } from './icons'
 import { Menu, Slider } from './controls'
 import './v3.css'
-
-function Brand() {
-  return (
-    <a href="#inicio" className="vlogo" aria-label="Agroelho Pet Center, início">
-      <b>
-        AGR
-        <Icon name="paw" />
-        ELHO
-      </b>
-      <small>PET CENTER</small>
-    </a>
-  )
-}
 
 function Stamp() {
   return (
@@ -47,7 +35,9 @@ export default function Page() {
   return (
     <div className="v3" id="inicio">
       <header className="bound3 head3">
-        <Brand />
+        <a href="#inicio" className="vlogo" aria-label="Agroelho Pet Center, início">
+          <Brand />
+        </a>
         <Menu />
         <a href={instagram} className="ig3" aria-label="Instagram da Agroelho">
           <Icon name="ig" size={24} />
@@ -207,7 +197,9 @@ export default function Page() {
       </main>
       <footer>
         <div className="bound3">
-          <Brand />
+          <a href="#inicio" className="vlogo" aria-label="Agroelho Pet Center, início">
+            <Brand />
+          </a>
           <a href="#loja">Av. Maruípe, 1530 · Vitória, ES</a>
           <a href={instagram}>Instagram</a>
           <a href={whatsapp}>WhatsApp</a>

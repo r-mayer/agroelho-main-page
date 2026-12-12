@@ -79,30 +79,9 @@ button:focus-visible {
   justify-self: end;
 }
 .brand {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: center;
-  color: var(--red);
-  line-height: 0.9;
-}
-.brand b {
-  display: flex;
-  align-items: center;
-  font:
-    bold 2.7rem/0.95 Bookman,
-    Georgia,
-    serif;
-  letter-spacing: -0.085em;
-}
-.brand svg {
-  width: 0.77em;
-  height: 0.77em;
-  margin: 0 0.03em;
-}
-.brand small {
-  font: bold 0.63rem/1.4 Arial;
-  letter-spacing: 0.4em;
-  margin-left: 0.4em;
+  display: block;
+  width: 240px;
+  height: auto;
 }
 .home {
   display: flex;
@@ -471,13 +450,8 @@ footer .wrap {
   gap: 22px;
 }
 footer .brand {
-  color: inherit;
-}
-footer .brand b {
-  font-size: 1.7rem;
-}
-footer .brand small {
-  font-size: 0.45rem;
+  width: 175px;
+  filter: brightness(0) invert(1);
 }
 footer p {
   margin-right: auto;
@@ -526,8 +500,8 @@ footer p {
   .mast-note:first-child {
     display: none;
   }
-  .brand b {
-    font-size: 2rem;
+  .brand {
+    width: min(52vw, 190px);
   }
   .social {
     font-size: 0.76rem;
