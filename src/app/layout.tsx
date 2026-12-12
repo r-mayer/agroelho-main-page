@@ -1,22 +1,15 @@
 import type { Metadata } from 'next'
-import { Poppins } from 'next/font/google'
 import './globals.css'
 
-const poppins = Poppins({ weight: ['400', '500', '600'], subsets: ['latin'] })
-
 export const metadata: Metadata = {
-  title: 'Agroelho Pet Center',
-  description: 'O melhor Pet Shop de Vitória e regiâo',
+  title: 'Agroelho Pet Center | Pet shop em Vitória desde 1994',
+  description:
+    'Pet shop, banho e tosa, farmácia pet e consultório veterinário na Avenida Maruípe, em Vitória. Fale com a Agroelho pelo WhatsApp.',
 }
-
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode
-}>) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
-      <body className={poppins.className}>{children}</body>
+    <html lang="pt-BR">
+      <body>{children}</body>
     </html>
   )
 }

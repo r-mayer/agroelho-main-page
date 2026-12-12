@@ -1,5 +1,4 @@
 import Image from 'next/image'
-import { OpenModalIcon } from '../../../../public/openModalIcon'
 import { VetIIcon } from '../../../../public/VetIIcon'
 import { DogIcon } from '../../../../public/DogIcon'
 import { LocationIcon } from '../../../../public/LocationIcon'
@@ -27,11 +26,11 @@ export const Header = () => {
 
                 <div className="flex items-center justify-center gap-x-2 max-w-fit">
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <g clip-path="url(#clip0_2301_253)">
+                    <g clipPath="url(#clip0_2301_253)">
                       <path
                         d="M13.0933 14.1666C11.4 15.8666 7.50665 14.72 4.42665 11.6066C1.34665 8.4933 0.133312 4.59996 1.83331 2.90663L3.68665 1.04663L7.26664 4.62663L5.93331 5.95996C5.66542 6.23187 5.51525 6.59826 5.51525 6.97996C5.51525 7.36167 5.66542 7.72806 5.93331 7.99996L7.99998 10.0666C8.27217 10.3365 8.63998 10.488 9.02331 10.488C9.40664 10.488 9.77445 10.3365 10.0466 10.0666L11.38 8.7333L14.96 12.3133L13.0933 14.1666Z"
                         stroke="black"
-                        stroke-miterlimit="10"
+                        strokeMiterlimit="10"
                       />
                     </g>
                     <defs>
@@ -45,11 +44,11 @@ export const Header = () => {
                 </div>
                 <div className="flex items-center justify-center gap-x-2 max-w-fit">
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <g clip-path="url(#clip0_2301_253)">
+                    <g clipPath="url(#clip0_2301_253)">
                       <path
                         d="M13.0933 14.1666C11.4 15.8666 7.50665 14.72 4.42665 11.6066C1.34665 8.4933 0.133312 4.59996 1.83331 2.90663L3.68665 1.04663L7.26664 4.62663L5.93331 5.95996C5.66542 6.23187 5.51525 6.59826 5.51525 6.97996C5.51525 7.36167 5.66542 7.72806 5.93331 7.99996L7.99998 10.0666C8.27217 10.3365 8.63998 10.488 9.02331 10.488C9.40664 10.488 9.77445 10.3365 10.0466 10.0666L11.38 8.7333L14.96 12.3133L13.0933 14.1666Z"
                         stroke="black"
-                        stroke-miterlimit="10"
+                        strokeMiterlimit="10"
                       />
                     </g>
                     <defs>

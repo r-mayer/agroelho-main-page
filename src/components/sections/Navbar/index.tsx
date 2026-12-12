@@ -1,5 +1,4 @@
 import Image from 'next/image'
-import { WhatsAppLogo } from '../../../../public/whatsappLogo'
 
 export const Navbar = () => {
   return (
